@@ -1,4 +1,4 @@
-### 1.0.0 TDB
+### 1.0.0 TBD
 
 * Add eslint
 * Add karma
