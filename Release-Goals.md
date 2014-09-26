@@ -1,4 +1,11 @@
-### 1.0.0 TBD
+### 0.1.0 TBD
 
 * Add eslint
+
+### 0.2.0 TBD
+
 * Add karma
+
+### 0.3.0 TBD
+
+* Watch files and rerun the tasks
