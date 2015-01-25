@@ -1,7 +1,7 @@
 ### 0.1.0 (13 Oct, 2014)
 * Add eslint
 
-### 0.2.0 TBD
+### 0.2.0 (25 Jan, 2015)
 
 * Add karma
 
